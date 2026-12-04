@@ -8,6 +8,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0022-generate-parentheses](https://github.com/Vardhan-2603/DSA/tree/master/0022-generate-parentheses) |
 | [0032-longest-valid-parentheses](https://github.com/Vardhan-2603/DSA/tree/master/0032-longest-valid-parentheses) |
 | [0115-distinct-subsequences](https://github.com/Vardhan-2603/DSA/tree/master/0115-distinct-subsequences) |
+| [0383-ransom-note](https://github.com/Vardhan-2603/DSA/tree/master/0383-ransom-note) |
 | [0678-valid-parenthesis-string](https://github.com/Vardhan-2603/DSA/tree/master/0678-valid-parenthesis-string) |
 ## Dynamic Programming
 |  |
@@ -35,6 +36,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Hash Table
 |  |
 | ------- |
+| [0383-ransom-note](https://github.com/Vardhan-2603/DSA/tree/master/0383-ransom-note) |
 | [3483-unique-3-digit-even-numbers](https://github.com/Vardhan-2603/DSA/tree/master/3483-unique-3-digit-even-numbers) |
 ## Recursion
 |  |
@@ -69,4 +71,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0678-valid-parenthesis-string](https://github.com/Vardhan-2603/DSA/tree/master/0678-valid-parenthesis-string) |
+## Counting
+|  |
+| ------- |
+| [0383-ransom-note](https://github.com/Vardhan-2603/DSA/tree/master/0383-ransom-note) |
 <!---LeetCode Topics End-->
