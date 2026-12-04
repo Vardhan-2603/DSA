@@ -1,18 +1,13 @@
+from collections import Counter   
 class Solution:
     def canConstruct(self, ransomNote: str, magazine: str) -> bool:
-        magazine=list(map(str,magazine))
-        ransomNote=list(ransomNote)
-        freq={}
-        for ch in magazine:
-            if ch in freq:
-                freq[ch]+=1
-            else:
-                freq[ch]=1
+        freq=Counter(magazine)
         for ch in ransomNote:
-            if ch not in freq or freq[ch]==0:
+            if freq[ch]==0 or ch not in freq:
                 return False
-            else:
-                freq[ch]-=1
-        return True            
+            freq[ch]-=1
+        return True         
+
+                    
 
         
