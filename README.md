@@ -11,6 +11,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0383-ransom-note](https://github.com/Vardhan-2603/DSA/tree/master/0383-ransom-note) |
 | [0387-first-unique-character-in-a-string](https://github.com/Vardhan-2603/DSA/tree/master/0387-first-unique-character-in-a-string) |
 | [0389-find-the-difference](https://github.com/Vardhan-2603/DSA/tree/master/0389-find-the-difference) |
+| [0392-is-subsequence](https://github.com/Vardhan-2603/DSA/tree/master/0392-is-subsequence) |
 | [0678-valid-parenthesis-string](https://github.com/Vardhan-2603/DSA/tree/master/0678-valid-parenthesis-string) |
 ## Dynamic Programming
 |  |
@@ -18,6 +19,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0022-generate-parentheses](https://github.com/Vardhan-2603/DSA/tree/master/0022-generate-parentheses) |
 | [0032-longest-valid-parentheses](https://github.com/Vardhan-2603/DSA/tree/master/0032-longest-valid-parentheses) |
 | [0115-distinct-subsequences](https://github.com/Vardhan-2603/DSA/tree/master/0115-distinct-subsequences) |
+| [0392-is-subsequence](https://github.com/Vardhan-2603/DSA/tree/master/0392-is-subsequence) |
 | [0678-valid-parenthesis-string](https://github.com/Vardhan-2603/DSA/tree/master/0678-valid-parenthesis-string) |
 | [3524-find-x-value-of-array-i](https://github.com/Vardhan-2603/DSA/tree/master/3524-find-x-value-of-array-i) |
 ## Math
@@ -92,4 +94,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0389-find-the-difference](https://github.com/Vardhan-2603/DSA/tree/master/0389-find-the-difference) |
+## Two Pointers
+|  |
+| ------- |
+| [0392-is-subsequence](https://github.com/Vardhan-2603/DSA/tree/master/0392-is-subsequence) |
 <!---LeetCode Topics End-->
